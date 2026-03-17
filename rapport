@@ -1,0 +1,20 @@
+# 📊 Rapport – Classification des Contribuables
+
+## 📌 Introduction  
+Dans un contexte où la gestion efficace des contribuables devient essentielle pour les administrations fiscales, l’utilisation des techniques de machine learning représente un outil puissant d’aide à la décision. Ce projet s’inscrit dans cette logique et a pour objectif de classifier les contribuables selon leur comportement, à partir d’un ensemble de données issues d’une base structurée. L’analyse permet non seulement de prédire la classe de comportement d’un contribuable, mais également d’identifier les facteurs influençant cette classification. Ainsi, ce travail vise à comparer plusieurs modèles de classification afin de déterminer le plus performant et le plus adapté à ce type de problématique.
+
+## 📊 Développement  
+Le projet repose sur l’exploitation d’un fichier contenant des informations relatives aux contribuables, notamment leur type, leur secteur d’activité ainsi que leur classe de comportement, qui constitue la variable cible. Dans un premier temps, un travail de prétraitement a été réalisé afin de rendre les données exploitables par les modèles. Les variables catégorielles ont été transformées en variables numériques à l’aide de la méthode Label Encoding, et les données ont été normalisées grâce à l’outil StandardScaler, afin d’assurer une meilleure performance des algorithmes.  
+
+Par la suite, les données ont été divisées en deux ensembles : un ensemble d’entraînement représentant 70 % des données et un ensemble de test représentant les 30 % restants. Cette séparation permet d’évaluer la capacité des modèles à généraliser leurs prédictions sur de nouvelles données.  
+
+Trois modèles de classification ont été utilisés dans le cadre de cette étude. Le premier est la régression logistique, un modèle simple et interprétable qui permet d’établir une relation linéaire entre les variables explicatives et la variable cible. Le deuxième modèle est le Random Forest, basé sur un ensemble d’arbres de décision, reconnu pour sa robustesse et sa capacité à gérer des relations complexes entre les variables. Enfin, le troisième modèle est le K-Nearest Neighbors (KNN), qui repose sur la proximité entre les observations pour effectuer ses prédictions.  
+
+L’évaluation des modèles a été réalisée à l’aide de plusieurs indicateurs de performance, notamment l’accuracy, le rapport de classification (precision, recall, F1-score) ainsi que la matrice de confusion. Les résultats obtenus montrent que les performances varient selon les modèles, avec une tendance générale en faveur du modèle Random Forest, qui offre une meilleure précision et une plus grande stabilité.  
+
+En complément, une analyse de l’importance des variables a été effectuée à l’aide du modèle Random Forest. Cette étape permet d’identifier les variables ayant le plus d’impact sur la classification des contribuables, ce qui constitue un apport important pour la compréhension du phénomène étudié.
+
+## ✅ Conclusion  
+En conclusion, ce projet a permis de mettre en œuvre différentes techniques de classification dans le but de prédire le comportement des contribuables. Les résultats obtenus montrent que le modèle Random Forest se distingue comme étant le plus performant parmi les modèles testés. Au-delà de la performance prédictive, ce travail met également en évidence l’importance de certaines variables dans l’explication du comportement des contribuables.  
+
+Toutefois, des améliorations peuvent être envisagées, notamment à travers l’utilisation de modèles plus avancés, l’optimisation des hyperparamètres ou encore l’enrichissement de la base de données. Ce type d’approche ouvre ainsi la voie à des applications concrètes dans le domaine de la finance et de la fiscalité, en contribuant à une meilleure gestion des risques et à une prise de décision plus éclairée.
